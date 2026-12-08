@@ -1,4 +1,4 @@
-# Portfolio Site Content: Jacob Aison, Esq.
+# Portfolio Site Content: Jacob Aison
 
 Builder notes: This file is the source of truth for all copy. Use it as written. Do not add claims, numbers, clients, testimonials, or photos that are not here. Do not use em dashes anywhere on the site. Items marked [CONFIRM] are open questions for Jacob: leave them off the page and list them when you finish.
 
@@ -6,18 +6,18 @@ Builder notes: This file is the source of truth for all copy. Use it as written.
 
 ## Page meta
 
-- Title: Jacob Aison, Esq. | U.S. Attorney and Legal Technology
-- Description: U.S.-licensed attorney (New York, Ohio) based in Israel. Commercial and transactional work, seven years inside a legal software company, and AI agents built for legal work.
+- Title: Jacob Aison | U.S. Attorney and Legal Technology
+- Description: U.S.-licensed attorney (New York, Ohio) based in Israel. Commercial and transactional work, nearly seven years inside a legal software company, and AI agents built for legal work.
 
 ---
 
 ## Hero
 
-**Jacob Aison, Esq.**
+**Jacob Aison**
 
 U.S. transactional attorney who builds AI tools for legal work.
 
-Licensed in New York and Ohio and based in Israel. Seven years as the attorney inside a legal software company, leading implementations for prosecutors and attorneys general, alongside a transactional practice in acquisitions, financings, and commercial agreements.
+Licensed in New York and Ohio and based in Israel. Nearly seven years as the attorney inside a legal software company, leading implementations for prosecutors and attorneys general, alongside a transactional practice in acquisitions, financings, and commercial agreements.
 
 Buttons: Email | LinkedIn | Resume (Legal, PDF) | Resume (Tech, PDF). Public resume copies have the phone number removed (docs/).
 
@@ -39,7 +39,6 @@ Designs and builds AI agents and custom Claude Skills that do structured legal w
 ## By the numbers
 
 - 30+ implementations led or co-led
-- $15M to $20M total implementation value
 - 500 users on the largest rollout
 - 14 counties on one statewide system
 - 2,000+ end users trained
@@ -96,9 +95,9 @@ Sample output: issues list and redline from a run on a specimen SaaS agreement w
 ### 4. Government case management implementations
 
 **Representative projects.**
-- U.S. Attorney's Office for the District of Columbia, Superior Court Division: $4M, 18-month, 500-user rollout
-- State of Vermont: State's Attorneys and Sheriff's Offices across 14 counties consolidated onto a single system instance
-- Ohio Attorney General's Office: 8 civil section implementations
+- Federal agency: 18-month, 500-user rollout
+- Statewide consolidation: 14 counties, 350 users, on a single system instance
+- State attorney general's office: 6 sequential deployments, all live on schedule
 
 **Role.**
 - Project lead and primary client contact
@@ -116,7 +115,7 @@ Law Office of Jacob J. Aison, 2018 to present. 20 to 30 transactions for 6 to 9 
 
 **Representative matters** (client details withheld)
 - Buyer-side acquisition of an operating logistics business: due diligence, asset purchase agreement and ancillary agreements, negotiation of the indemnification cap, basket, and escrow, and closing. Consideration included cash, a seller note, and an earn-out.
-- Seller-side sale of a controlling interest in a state-licensed cannabis business, structured around state ownership rules, with closing conditioned on regulatory approval and preceded by a pre-diligence compliance audit.
+- Seller-side sale of a controlling interest in a state-licensed retail business in a highly regulated industry, structured around state ownership rules, with closing conditioned on regulatory approval and preceded by a pre-diligence compliance audit.
 - Lender and borrower representation in commercial financings.
 - Capital raising and securities law compliance for startups.
 - Commercial leases and operating, vendor, services, licensing, and non-disclosure agreements.
