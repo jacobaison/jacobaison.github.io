@@ -15,7 +15,7 @@ Builder notes: This file is the source of truth for all copy. Use it as written.
 
 **Jacob Aison**
 
-U.S. transactional attorney who builds AI tools for legal work.
+U.S. attorney who brings legal technology into practice, from case management rollouts to AI agents.
 
 Licensed in New York and Ohio and based in Israel. Nearly seven years as the attorney inside a legal software company, leading implementations for prosecutors and attorneys general, alongside a transactional practice in acquisitions, financings, and commercial agreements.
 
