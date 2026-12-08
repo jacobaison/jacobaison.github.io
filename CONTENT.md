@@ -127,7 +127,7 @@ Law Office of Jacob J. Aison, 2018 to present. 20 to 30 transactions for 6 to 9 
 - **Law Office of Jacob J. Aison**: Attorney and Founder, 2018 to present
 - **Matrix Pointe Software**: Senior Client Services Attorney, 2022 to 2026; Client Services Attorney, 2019 to 2022
 - **NYS Office for People with Developmental Disabilities**: Contract Manager and Policy Analyst, 2015 to 2018. Managed approximately $18M in federal grant funds.
-- **The Margolis Law Firm**: Legal Assistant and Paralegal, 2009 to 2011. Employment-based immigration petitions (H-1B, O-1, PERM, J-1).
+- **The Margolis Law Firm**: Legal Assistant and Paralegal, 2009 to 2012. Employment-based immigration petitions (H-1B, O-1, PERM, J-1).
 
 ---
 
@@ -136,7 +136,7 @@ Law Office of Jacob J. Aison, 2018 to present. 20 to 30 transactions for 6 to 9 
 - J.D., New England Law | Boston, 2015
 - B.A., Criminal Justice, SUNY Plattsburgh, 2008
 - Admitted: New York (2018), Ohio (2021)
-- Israel Bar Association Foreign Lawyer registration (ethics exam passed)
+- Israel Bar Association Foreign Lawyer ethics exam passed
 - Languages: English (native); Hebrew (beginner, studying)
 
 ---
